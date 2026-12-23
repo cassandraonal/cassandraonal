@@ -106,7 +106,7 @@ I’m an aspiring **Cybersecurity Professional** with an A.A.S. Degree in Cybers
 ![214644145-264f4759-7633-441e-9d67-d8dda9d50d26](https://github.com/user-attachments/assets/8e14a44d-551a-47d2-a881-628517b67d39)
 ## 📫 Contact Me! 
 
-I’m always open to discussing projects, cybersecurity, or collaboration opportunities!  
+I’m always open to discussing projects, cybersecurity, the use of ai or collaboration opportunities!  
 [Email Me](mailto:cassandraoonal@gmail.com) • [LinkedIn](https://www.linkedin.com/in/cassandra-onal-01b184351/)
 ⭐️ _Thanks for visiting my GitHub profile!_![241763891-7bb1e704-6026-48f9-8435-2f4d40101348](https://github.com/user-attachments/assets/0774d965-8457-44b6-b506-cdf0622a4407)
 
