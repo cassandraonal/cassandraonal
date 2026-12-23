@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Cassandra Sbordoni 
+# 👋 Hi, I'm Cassandra Onal 
 
 ![212747903-e9bdf048-2dc8-41f9-b973-0e72ff07bfba](https://github.com/user-attachments/assets/06311b3f-2ac6-49b0-af96-fb9e67918868)
 
@@ -9,7 +9,7 @@
 
 ## 🎓 About Me
 
-I’m an aspiring **Cybersecurity Professional** pursuing my A.A.S. Degree in Cybersecurity at **Queensborough Community College, CUNY**, graduating in May 2026. I combine strong programming skills in **Python** and **C++** with practical cybersecurity experience and a passion for protecting systems.
+I’m an aspiring **Cybersecurity Professional** with an A.A.S. Degree in Cybersecurity from **Queensborough Community College, CUNY**, currently pursing my bachelors degree in computer science at **Queens College**. I combine strong programming skills in **Python** , **C++** , **Java** and **SQL** with practical cybersecurity experience and a passion for protecting systems.
 
 ---
 
@@ -21,6 +21,7 @@ I’m an aspiring **Cybersecurity Professional** pursuing my A.A.S. Degree in Cy
 | C++         | Exception Handling    | Visual Studio Code     | Communication       |
 | Java        | User Authentication   | Thonny                 | Problem Solving     |
 |             | Penetration Testing   | Wireshark, Nmap        | Adaptability        |
+|SQL          | Database handling     | MySQL                  | data story telling  |
 
 ---
 ## Here are just some of projects I have done inside of my repositories:
@@ -106,6 +107,6 @@ I’m an aspiring **Cybersecurity Professional** pursuing my A.A.S. Degree in Cy
 ## 📫 Contact Me! 
 
 I’m always open to discussing projects, cybersecurity, or collaboration opportunities!  
-[Email Me](mailto:cassandrasbordoni5108@gmail.com) • [LinkedIn](https://linkedin.com/in/cassandra-sbordoni-01b184351/)
+[Email Me](mailto:cassandraoonal@gmail.com) • [LinkedIn](https://www.linkedin.com/in/cassandra-onal-01b184351/)
 ⭐️ _Thanks for visiting my GitHub profile!_![241763891-7bb1e704-6026-48f9-8435-2f4d40101348](https://github.com/user-attachments/assets/0774d965-8457-44b6-b506-cdf0622a4407)
 
